@@ -1,13 +1,11 @@
 Welcome to the jchempaint wiki!
 
-{||-
-|[[File:news.png]]
-| width=20px | || || January 2010: The JCP 3.0.1 release is available. This is a bugfix release for 3.0. [http://sourceforge.net/projects/cdk/files/ Download here] or have a look at the [http://cdk.svn.sourceforge.net/viewvc/cdk/jchempaint/branches/3_0/changelog.txt?revision=15294 changelog]. 
-December 2009: We have finished the JCP 3.0 release. This is a totally reworked design, offering a more user friendly interface. We have done thorough testing and are confident this is a better and more stable release than ever. The applet is also signed so that it can do IO and is smaller and faster than ever. [http://sourceforge.net/projects/cdk/files/ Downloads] and a [http://www.ebi.ac.uk/steinbeck-srv/jchempaint30-nightly/EditorApplet.html test page for the applet] are available.
-|}
+'''News'''
+*May 2012: Development, wiki, and tracker is being moved to github. Please forgive any anachronisms.
+*January 2010: The JCP 3.0.1 release is available. This is a bugfix release for 3.0. [http://sourceforge.net/projects/cdk/files/ Download here] or have a look at the [http://cdk.svn.sourceforge.net/viewvc/cdk/jchempaint/branches/3_0/changelog.txt?revision=15294 changelog]. 
+*December 2009: We have finished the JCP 3.0 release. This is a totally reworked design, offering a more user friendly interface. We have done thorough testing and are confident this is a better and more stable release than ever. The applet is also signed so that it can do IO and is smaller and faster than ever. [http://sourceforge.net/projects/cdk/files/ Downloads] and a [http://www.ebi.ac.uk/steinbeck-srv/jchempaint30-nightly/EditorApplet.html test page for the applet] are available.
 
-
-JChemPaint (or JCP for short here) is the editor and viewer for 2D chemical structures developed using [http://sourceforge.net/apps/mediawiki/cdk/index.php?title=Main_Page CDK].
+'''''JChemPaint''''' (or JCP for short here) is the editor and viewer for 2D chemical structures developed using [http://sourceforge.net/apps/mediawiki/cdk/index.php?title=Main_Page CDK].
 It is implemented in several forms: a Java application and two varieties of Java applet.
 
 = JChemPaint Editor applet =
@@ -74,8 +72,6 @@ In some aspects JChemPaint is different from other 2D editors:
 * JChemPaint is translated into several languages: Dutch, French, German, Polish, Portuguese and Spanish.
 <hr /><br />
 
-{{clear}}
-
 = Who did it? =
 
 JChemPaint was originally written by Christoph Steinbeck, soon after co-developed with Egon Willighagen, and is now developed by the Steinbeck Group [http://www.ebi.ac.uk/Information/Staff/viewgallery_steinbeck.php group] and a team of international developers.
@@ -87,11 +83,11 @@ Jmol again is a visualisation and analysis tool for 3D molecular structures, sta
 
 = How can I participate? =
 
-JChemPaint is developed as a [http://www.sourceforge.net/ SourceForge] project labeled [http://sourceforge.net/projects/jchempaint/ JChemPaint Applet and Swing Application]. SourceForge provides bugtracking, mailing lists and last but not least SVN access.
+JChemPaint is developed as a [http://github.com GitHub] project and we haven't decided about the final location. This may well be it. GitHub provides the repository, wiki pages, and bugtracking. The mailing list stays at sourceforge for the moment.
 
 There is more than one way to participate:
 
-* You can participate in the dicussion lists, by making recommendations for new features, submitting bug reports, etc. Bugs reports and feature requests can be made with our bugtracker [http://sourceforge.net/apps/trac/jchempaint/ Trac]
+* You can participate in the dicussion lists, by making recommendations for new features, submitting bug reports, etc. Bugs reports and feature requests can be made with our bugtracker [https://github.com/rwst/jchempaint/issues Issues]
 * You can write documentation.
 * You can write source code.
 * You can [[JCP3/Internationalization | translate]] the interface into other languages, or help maintain the existing translations.
