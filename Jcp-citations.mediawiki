@@ -1,0 +1,55 @@
+Murray-Rust, P, Rzepa, HS, Tyrrell, SM, and Zhang, Y (2004).
+Representation and use of chemistry in the global electronic age
+Organic & Biomolecular Chemistry 2(22):3192-3203.
+
+Murray-Rust, P, Rzepa, HS, and Wright, M (2001).
+Development of chemical markup language (CML) as a system for handling complex chemical content
+New Journal of Chemistry 25(4):618-634.
+
+Willighagen, E (2001).
+Processing CML conventions in Java
+Internet Journal of Chemistry 4.
+
+Krause, S, Willighagen, E, and Steinbeck, C (2000).
+JChemPaint - Using the Collaborative Forces of the Internet to Develop a Free Editor for 2D Chemical Structures
+Molecules 5:93-98.
+
+Helson, HE (1999).
+Structure Diagram Generation
+In: Reviews in Computational Chemistry, edited by Lipkowitz, K. B. and Boyd, D. B.. Wiley-VCH, New York, pages 313-398.
+
+Murray-Rust, P, and Rzepa, HS (1999).
+Chemical markup, XML, and the Worldwide Web. 1. Basic principles
+Journal of Chemical Information and Computer Sciences 39(6):928-942.
+
+Raymond, ES (1999).
+The Cathedral & the Bazaar
+O'Reilly & Associates, Inc., Sebastopol, CA 95472. (1 edition).
+
+Dalby, A, Nourse, J, Gushurst, A, Hounshell, W, Grier, D, Leland, B, and Laufer, J (1992).
+Description of Several Chemical Structure File Formats Used by Computer Programs Developed at Molecular Design Limited
+Journal of Chemical Information and Computer Sciences 244.
+
+Dalby, A, Nourse, JG, Hounshell, WD, Gushurst, AK, Grier, DL, Leland, BA, and Laufer, J (1992).
+Description of Several Chemical Structure File Formats Used by Computer Programs Developed at Molecular Design Limited
+Journal of Chemical Information and Computer Sciences 32:244-255.
+
+Bley, K, Brandt, J, Dengler, A, Frank, R, and Ugi, I (1991).
+Constitutional Formulae generated from Connectivity Information: the Program MDRAW
+Journal of Chemical Research (M):2601-2689.
+
+Weininger, D, Weininger, A, and Weininger, JL (1989).
+SMILES 2. Algorithm for Generation of Unique SMILES Notation
+Journal of Chemical Information and Computer Sciences 29:97-101.
+
+Weininger, D (1988).
+SMILES, a Chemical Language and Information System. 1. Introduction to Methodology and Encoding Rules
+Journal of Chemical Information and Computer Sciences 28:31-36.
+
+Bremser, W (1985).
+Expectation Ranges of 13-C NMR Chemical Shifts
+Magnetic Resonance in Chemistry 23(4):271-275.
+
+Bremser, W (1978).
+HOSE - A Novel Substructure Code
+Analytica Chimica Acta 103:355-365.
