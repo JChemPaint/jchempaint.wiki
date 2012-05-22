@@ -7,9 +7,14 @@ To start developing on JChempaint (also "JCP"), you need java code checkouts of 
 CDK provides the core cheminformatics functionality, JCP deals with the drawing and rendering aspects.
 In Eclipse, you define two Java projects. One for the CDK code, the other for JCP code. The JCP Eclipse project needs a dependency on the CDK (Project properties -> Java build path -> Projects, add the CDK as a required project for JCP). 
 
-See also:
-* [[Checking out JCP]]
-
+* read '''Building the application''' below
+* apply the changes to config files as described
+* make sure you have eclipse >= 3.6
+* install the JavaCC plugin from http://eclipse-javacc.sourceforge.net/
+* create two projects in eclipse, CDK and, say, JCP
+* make JCP dependent on CDK
+* select CDK/src/main/org/openscience/cdk/iupac/parser/NomParser.jj and right-click compile with JavaCC
+* select CDK/src/main/org/openscience/cdk/smiles/smarts/parser/SMARTSParser.jjt and right-click compile with JavaCC (anyone to automate this?)
 
 '''Running from Eclipse'''
 
@@ -40,7 +45,7 @@ then reflect that newest patch.
 
 Following are the instructions to compile the newest JChemPaint from the repositories
 * github/cdk/cdk
-* jchempaint.sourceforge.net (SVN)
+* github/rwst/jchempaint
 
 Use 'ant' to build the Jchempaint application. You must first edit the file 'ant.properties' located in the top folder, to make it point to a valid CDK checkout (property cdk.dir=...)
 Then run: ant clean dist
@@ -55,10 +60,8 @@ Here is a list of all commands you will have to give:
  git log ebicdk/ebiPatches ^master
  ant
   
- wget http://cdk.svn.sourceforge.net/viewvc/cdk/jchempaint/?view=tar
- mv index.html?view=tar jcp.tar.gz
- gunzip < jcp.tar.gz | tar xvf -
- cd jchempaint/trunk
+ git clone git@github.com:rwst/jchempaint.git
+ cd jchempaint
  cp ant.properties.template ant.properties
  edit ant.properties (set cdk.dir=/home/vedrin/jcp/20120405/cdk)
  edit build.xml (set <include name="org/openscience/jchempaint/**" /> for target dist
@@ -162,4 +165,4 @@ Virtual user "cheminf" runs a daily cron job that puts the latest development bu
 * [[JCP GUI configuration]]
 
 
-* To report bugs in JCP or to propose enhancements: go to [https://sourceforge.net/apps/trac/jchempaint/ the Trac system]
+* To report bugs in JCP or to propose enhancements: go to [https://github.com/rwst/jchempaint/issues the issue tracker]
