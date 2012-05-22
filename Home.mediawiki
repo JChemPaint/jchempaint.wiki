@@ -129,7 +129,7 @@ If needed, the language can be changed in this way:
 
 = Development =
 
-Developers, please refer to the [[Development_jcp]] page.
+Developers, please refer to the [[Development-jcp]] page.
 
 = Bugs =
 
