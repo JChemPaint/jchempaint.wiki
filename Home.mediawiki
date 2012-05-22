@@ -1,8 +1,5 @@
 Welcome to the jchempaint wiki!
 
-{{TOCright}}
-
-
 {||-
 |[[File:news.png]]
 | width=20px | || || January 2010: The JCP 3.0.1 release is available. This is a bugfix release for 3.0. [http://sourceforge.net/projects/cdk/files/ Download here] or have a look at the [http://cdk.svn.sourceforge.net/viewvc/cdk/jchempaint/branches/3_0/changelog.txt?revision=15294 changelog]. 
@@ -10,7 +7,7 @@ December 2009: We have finished the JCP 3.0 release. This is a totally reworked 
 |}
 
 
-JChemPaint (or JCP for short here) is the editor and viewer for 2D chemical structures developed using [[Main_Page|CDK]].
+JChemPaint (or JCP for short here) is the editor and viewer for 2D chemical structures developed using [http://sourceforge.net/apps/mediawiki/cdk/index.php?title=Main_Page CDK].
 It is implemented in several forms: a Java application and two varieties of Java applet.
 
 = JChemPaint Editor applet =
@@ -23,7 +20,7 @@ For demonstration, the Steinbeck group (EBI) hosts various releases of the apple
 
 A snapshot of the 3.0 release applet is given below:
 
-[[Image:JChemPaint_editor_shot.png|300px]]
+[[File:JChemPaint_editor_shot.png|300px]]
 
 To learn how to insert and use the applet within a web page, see [[JChemPaint Inside Webpages]].
 
