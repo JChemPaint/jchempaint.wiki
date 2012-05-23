@@ -1,0 +1,3 @@
+    (cur) (prev) 11:31, 19 January 2010 Shk3 (Talk | contribs) (854 bytes)
+    (cur) (prev) 11:20, 7 December 2009 Shk3 (Talk | contribs) (816 bytes) (Created page with 'This section explains how the GUI (menus/toolbars) is configured in JCP. * There can be different GUIs for JCP. Each of them is defined by a JCPGUI_x.properties file in the org.o…')
+
