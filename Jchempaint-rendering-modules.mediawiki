@@ -1,12 +1,103 @@
-    (cur) (prev) 08:51, 20 October 2008 Egonw (Talk | contribs) (3,018 bytes) (→Extra)
-    (cur) (prev) 08:46, 20 October 2008 Egonw (Talk | contribs) (2,666 bytes) (→Extra)
-    (cur) (prev) 08:44, 20 October 2008 Egonw (Talk | contribs) (2,660 bytes) (→Extra)
-    (cur) (prev) 08:24, 20 October 2008 Egonw (Talk | contribs) (2,098 bytes) (→Basic)
-    (cur) (prev) 08:18, 20 October 2008 Egonw (Talk | contribs) (1,839 bytes) (→Controller Feedback)
-    (cur) (prev) 08:10, 20 October 2008 Egonw (Talk | contribs) (1,446 bytes) (→Controller Feedback)
-    (cur) (prev) 08:04, 20 October 2008 Egonw (Talk | contribs) (1,411 bytes)
-    (cur) (prev) 08:02, 20 October 2008 Egonw (Talk | contribs) (1,173 bytes)
-    (cur) (prev) 07:58, 20 October 2008 Egonw (Talk | contribs) (1,048 bytes) (→Basic)
-    (cur) (prev) 07:51, 20 October 2008 Egonw (Talk | contribs) (436 bytes) (→Basic)
-    (cur) (prev) 07:46, 20 October 2008 Egonw (Talk | contribs) (294 bytes) (First renderer requirement.)
+The <i>builder</i> is defined as:
 
+<code lang="java">
+IChemObjectBuilder builder = new NonotificationChemObjectBuilder();
+</code>
+
+= Basic =
+
+{|
+! CDK code
+! JChemPaint output
+! Comment
+|-
+|valign="top"| <pre>IAtom atom = builder.newAtom("C");
+atom.setHydrogenCount(2);</pre>
+| [[Image:Jcp_subscript.svg|100px]]
+[[Image:Jcp_subscript2.svg|100px]]
+|valign="top"| The implicit hydrogens are always placed away from connecting bonds.
+|-
+|valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
+IAtom atom1 = builder.newAtom("C");
+IBond bond = builder.newBond(atom0, atom1, IBond.Order.SINGLE);</pre>
+| [[Image:Jcp_singleBond.svg|100px]]
+|
+|-
+|valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
+IAtom atom1 = builder.newAtom("C");
+IBond bond = builder.newBond(atom0, atom1, IBond.Order.DOUBLE);</pre>
+| [[Image:Jcp_doubleBond.svg|100px]]
+|
+|-
+|valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
+IAtom atom1 = builder.newAtom("C");
+IBond bond = builder.newBond(atom0, atom1, IBond.Order.TRIPLE);</pre>
+| [[Image:Jcp_tripleBond.svg|100px]]
+|
+|-
+|valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
+atom0.setFormalCharge(1);
+</pre>
+| [[Image:Jcp_positive.svg|100px]]
+|
+|-
+|valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
+atom0.setFormalCharge(-1);
+</pre>
+| [[Image:Jcp_negative.svg|100px]]
+|
+|}
+
+= Extra = 
+
+{|
+! CDK code
+! JChemPaint output
+! Comment
+|-
+|valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
+atom0.setMassNumber(13);</pre>
+| [[Image:Jcp_isotope.svg|100px]]
+|
+|-
+|valign="top"| <pre>IAtomContainer benzene = builder.newAtomContainer();
+IAtom atom0 = builder.newAtom("C"); benzene.addAtom(atom0);
+IAtom atom1 = builder.newAtom("C"); benzene.addAtom(atom1);
+IAtom atom2 = builder.newAtom("C"); benzene.addAtom(atom2);
+IAtom atom3 = builder.newAtom("C"); benzene.addAtom(atom3);
+IAtom atom4 = builder.newAtom("C"); benzene.addAtom(atom4);
+IAtom atom5 = builder.newAtom("C"); benzene.addAtom(atom5);
+benzene.addBond(builder.newBond(atom0, atom1, SINGLE));
+benzene.addBond(builder.newBond(atom0, atom1, DOUBLE));
+benzene.addBond(builder.newBond(atom0, atom1, SINGLE));
+benzene.addBond(builder.newBond(atom0, atom1, DOUBLE));
+benzene.addBond(builder.newBond(atom0, atom1, SINGLE));
+benzene.addBond(builder.newBond(atom0, atom1, DOUBLE));
+renderParams.setAromaticityRings(true);</pre>
+| [[Image:Jcp_benzene.svg|250px]]
+| This requires ring and aromaticity detection, hence <i>extra</i>.
+|}
+
+= Controller Feedback = 
+
+{|
+! CDK code
+! JChemPaint output
+! Comment
+|-
+|valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
+renderParam.setHightighted(atom0);</pre>
+| [[Image:Jcp_highlighting.svg|100px]]
+|
+|-
+|valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
+IAtom atom1 = builder.newAtom("C");
+IBond bond0 = builder.newBond(atom0, atom1, IBond.Order.SINGLE);
+IAtomContainer highlighted = builder.newAtomContainer();
+highlighted.addAtom(atom0);
+highlighted.addAtom(atom1);
+highlighted.addBond(bond0);
+renderParam.setHightighted(highlighted);</pre>
+| [[Image:Jcp_highlightingBond.svg|100px]]
+|
+|}
