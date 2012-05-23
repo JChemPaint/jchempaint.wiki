@@ -14,7 +14,7 @@ here, the arrows indicate the dynamics of this architecture. A collection of <tt
 
 ===Generator Modules===
 
-The generator can be modular to allow for generation of rendering elements at various levels of complexity. Some examples of these levels, with associated images, are shown here : [[JChemPaint_Rendering_Modules]].
+The generator can be modular to allow for generation of rendering elements at various levels of complexity. Some examples of these levels, with associated images, are shown here : [[Jchempaint-rendering-modules]].
 
 ===Visitors===
 
