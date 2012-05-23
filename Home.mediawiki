@@ -2,8 +2,6 @@ Welcome to the jchempaint wiki!
 
 '''News'''
 *May 2012: Development, wiki, and tracker is being moved to github. Please forgive any anachronisms.
-*January 2010: The JCP 3.0.1 release is available. This is a bugfix release for 3.0. [http://sourceforge.net/projects/cdk/files/ Download here] or have a look at the [https://github.com/rwst/jchempaint/blob/master/changelog.txt changelog]. 
-*December 2009: We have finished the JCP 3.0 release. This is a totally reworked design, offering a more user friendly interface. We have done thorough testing and are confident this is a better and more stable release than ever. The applet is also signed so that it can do IO and is smaller and faster than ever. [http://sourceforge.net/projects/cdk/files/ Downloads] and a [http://www.ebi.ac.uk/steinbeck-srv/jchempaint30-nightly/EditorApplet.html test page for the applet] are available.
 
 '''''JChemPaint''''' (or JCP for short here) is the editor and viewer for 2D chemical structures developed using [http://sourceforge.net/apps/mediawiki/cdk/index.php?title=Main_Page CDK].
 It is implemented in several forms: a Java application and two varieties of Java applet.
