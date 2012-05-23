@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="85mm" height="54mm" id="svg2431" sodipodi:version="0.32" inkscape:version="0.46" sodipodi:docname="Jcp_singleBond.svg" inkscape:output_extension="org.inkscape.output.svg.inkscape">
+  <defs id="defs3">
+    <inkscape:perspective sodipodi:type="inkscape:persp3d" inkscape:vp_x="0 : 95.669289 : 1" inkscape:vp_y="0 : 1000 : 0" inkscape:vp_z="301.18109 : 95.669289 : 1" inkscape:persp3d-origin="150.59055 : 63.779526 : 1" id="perspective2438"/>
+  </defs>
+  <sodipodi:namedview id="base" pagecolor="#ffffff" bordercolor="#666666" borderopacity="1.0" inkscape:pageopacity="0.0" inkscape:pageshadow="2" inkscape:zoom="1.2" inkscape:cx="160" inkscape:cy="90" inkscape:document-units="mm" inkscape:current-layer="layer1" showgrid="false" inkscape:window-width="640" inkscape:window-height="670" inkscape:window-x="632" inkscape:window-y="38"/>
+  <metadata id="metadata2435">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g inkscape:label="Layer 1" inkscape:groupmode="layer" id="layer1">
+    <text xml:space="preserve" style="font-size:126.43609619px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans" x="8.0896902" y="133.9088" id="text2383" transform="scale(1.0122455,0.9879026)"><tspan sodipodi:role="line" id="tspan2385" x="8.0896902" y="133.9088">C</tspan></text>
+    <text xml:space="preserve" style="font-size:177.39154053px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans" x="64.49157" y="173.87703" id="text2504" transform="scale(1.4392586,0.6948022)"><tspan sodipodi:role="line" id="tspan2506" x="64.49157" y="173.87703">-</tspan></text>
+    <text xml:space="preserve" style="font-size:126.43609619px;font-style:normal;font-weight:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans" x="182.95262" y="131.73323" id="text2670" transform="scale(1.0122455,0.9879026)"><tspan sodipodi:role="line" id="tspan2672" x="182.95262" y="131.73323">C</tspan></text>
+  </g>
+</svg>
