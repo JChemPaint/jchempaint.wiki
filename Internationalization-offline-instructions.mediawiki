@@ -1,5 +1,0 @@
-    (cur) (prev) 20:31, 22 December 2009 Aherraez (Talk | contribs) (3,288 bytes) (link to online translation)
-    (cur) (prev) 12:34, 29 September 2009 Shk3 (Talk | contribs) (3,198 bytes) (→Instructions for translators of JChemPaint: how to start a new language translation or update an existing one)
-    (cur) (prev) 23:54, 20 January 2009 Aherraez (Talk | contribs) m (3,102 bytes) (→6. Send the translation)
-    (cur) (prev) 23:51, 20 January 2009 Aherraez (Talk | contribs) (3,102 bytes) (instructions for translators)
-
