@@ -13,38 +13,38 @@ IChemObjectBuilder builder = new NonotificationChemObjectBuilder();
 |-
 |valign="top"| <pre>IAtom atom = builder.newAtom("C");
 atom.setHydrogenCount(2);</pre>
-| [[Image:Jcp_subscript.svg|100px]]
-[[Image:Jcp_subscript2.svg|100px]]
+| [[Jcp_subscript.png]]
+[[Jcp_subscript2.png]]
 |valign="top"| The implicit hydrogens are always placed away from connecting bonds.
 |-
 |valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
 IAtom atom1 = builder.newAtom("C");
 IBond bond = builder.newBond(atom0, atom1, IBond.Order.SINGLE);</pre>
-| [[Image:Jcp_singleBond.svg|100px]]
+| [[Jcp_singleBond.png]]
 |
 |-
 |valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
 IAtom atom1 = builder.newAtom("C");
 IBond bond = builder.newBond(atom0, atom1, IBond.Order.DOUBLE);</pre>
-| [[Image:Jcp_doubleBond.svg|100px]]
+| [[Jcp_doubleBond.png]]
 |
 |-
 |valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
 IAtom atom1 = builder.newAtom("C");
 IBond bond = builder.newBond(atom0, atom1, IBond.Order.TRIPLE);</pre>
-| [[Image:Jcp_tripleBond.svg|100px]]
+| [[Jcp_tripleBond.png]]
 |
 |-
 |valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
 atom0.setFormalCharge(1);
 </pre>
-| [[Image:Jcp_positive.svg|100px]]
+| [[Jcp_positive.png]]
 |
 |-
 |valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
 atom0.setFormalCharge(-1);
 </pre>
-| [[Image:Jcp_negative.svg|100px]]
+| [[Jcp_negative.png]]
 |
 |}
 
@@ -57,7 +57,7 @@ atom0.setFormalCharge(-1);
 |-
 |valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
 atom0.setMassNumber(13);</pre>
-| [[Image:Jcp_isotope.svg|100px]]
+| [[Jcp_isotope.png]]
 |
 |-
 |valign="top"| <pre>IAtomContainer benzene = builder.newAtomContainer();
@@ -74,7 +74,7 @@ benzene.addBond(builder.newBond(atom0, atom1, DOUBLE));
 benzene.addBond(builder.newBond(atom0, atom1, SINGLE));
 benzene.addBond(builder.newBond(atom0, atom1, DOUBLE));
 renderParams.setAromaticityRings(true);</pre>
-| [[Image:Jcp_benzene.svg|250px]]
+| [[Jcp_benzene.png]]
 | This requires ring and aromaticity detection, hence <i>extra</i>.
 |}
 
@@ -87,7 +87,7 @@ renderParams.setAromaticityRings(true);</pre>
 |-
 |valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
 renderParam.setHightighted(atom0);</pre>
-| [[Image:Jcp_highlighting.svg|100px]]
+| [[Jcp_highlighting.png]]
 |
 |-
 |valign="top"| <pre>IAtom atom0 = builder.newAtom("C");
@@ -98,6 +98,6 @@ highlighted.addAtom(atom0);
 highlighted.addAtom(atom1);
 highlighted.addBond(bond0);
 renderParam.setHightighted(highlighted);</pre>
-| [[Image:Jcp_highlightingBond.svg|100px]]
+| [[Jcp_highlightingBond.png]]
 |
 |}
