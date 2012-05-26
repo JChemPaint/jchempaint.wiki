@@ -45,7 +45,7 @@ then reflect that newest patch.
 
 Following are the instructions to compile the newest JChemPaint from the repositories
 * github/cdk/cdk
-* github/rwst/jchempaint
+* github/JChemPaint/jchempaint
 
 Use 'ant' to build the Jchempaint application. You must first edit the file 'ant.properties' located in the top folder, to make it point to a valid CDK checkout (property cdk.dir=...)
 Then run: ant clean dist
@@ -60,7 +60,7 @@ Here is a list of all commands you will have to give:
  git log ebicdk/ebiPatches ^master
  ant
   
- git clone git@github.com:rwst/jchempaint.git
+ git clone git@github.com:JChemPaint/jchempaint.git
  cd jchempaint
  cp ant.properties.template ant.properties
  edit ant.properties (set cdk.dir=/home/vedrin/jcp/20120405/cdk)
@@ -165,4 +165,4 @@ Virtual user "cheminf" runs a daily cron job that puts the latest development bu
 * [[JCP GUI configuration]]
 
 
-* To report bugs in JCP or to propose enhancements: go to [https://github.com/rwst/jchempaint/issues the issue tracker]
+* To report bugs in JCP or to propose enhancements: go to [https://github.com/JChemPaint/jchempaint/issues the issue tracker]
