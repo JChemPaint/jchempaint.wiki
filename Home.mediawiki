@@ -85,7 +85,7 @@ JChemPaint is developed as a [http://github.com GitHub] project and we haven't d
 
 There is more than one way to participate:
 
-* You can participate in the dicussion lists, by making recommendations for new features, submitting bug reports, etc. Bugs reports and feature requests can be made with our bugtracker [https://github.com/rwst/jchempaint/issues Issues]
+* You can participate in the dicussion lists, by making recommendations for new features, submitting bug reports, etc. Bugs reports and feature requests can be made with our bugtracker [https://github.com/JChemPaint/jchempaint/issues Issues]
 * You can write documentation.
 * You can write source code.
 * You can [[Internationalization| translate]] the interface into other languages, or help maintain the existing translations.
@@ -131,7 +131,7 @@ Developers, please refer to the [[Development-jcp]] page.
 
 = Bugs =
 
-* To report bugs in JCP or to propose enhancements: go to [https://github.com/rwst/jchempaint/issues the Issue tracker]
+* To report bugs in JCP or to propose enhancements: go to [https://github.com/JChemPaint/jchempaint/issues the Issue tracker]
 
 = Literature & Citations =
 
