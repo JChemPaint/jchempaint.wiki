@@ -1,4 +1,4 @@
-From Egon Wilighagen:
+From Egon Willighagen:
 
 now the rendering/controlling development is strongly picking up
 again, I would like to point out the following...
