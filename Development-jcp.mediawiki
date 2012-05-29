@@ -161,6 +161,7 @@ Virtual user "cheminf" runs a daily cron job that puts the latest development bu
 * [[New Renderer Architecture]]
 * [[JCP3/Internationalization]]
 * [[Undo/Redo]]
+* [[Zoom and scale]]
 * [[Templates]]
 * [[JCP GUI configuration]]
 
