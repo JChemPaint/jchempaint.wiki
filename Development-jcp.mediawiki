@@ -54,10 +54,6 @@ Here is a list of all commands you will have to give:
 
  git clone git://github.com/cdk/cdk.git
  cd cdk
- git checkout -b cdk-1.4.5-copy cdk-1.4.5
- git remote add ebicdk  http://www.ebi.ac.uk/steinbeck-srv/git/cdk
- git fetch ebicdk
- git log ebicdk/ebiPatches ^master
  ant
   
  git clone git@github.com:JChemPaint/jchempaint.git
@@ -157,9 +153,9 @@ Virtual user "cheminf" runs a daily cron job that puts the latest development bu
 
 '''Some more topics'''
 
-* [[Past JCP Events]]
+* [[Cdk and its branches]]
 * [[New Renderer Architecture]]
-* [[JCP3/Internationalization]]
+* [[Jcp3/Internationalization]]
 * [[Undo/Redo]]
 * [[Zoom and scale]]
 * [[Templates]]
