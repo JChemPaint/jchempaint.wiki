@@ -1,0 +1,16 @@
+Let's gather what is known about the branches of CDK that presumably hold code that would be worthwhile to backport:
+
+* '''CDK-JChemPaint''': this "patch" is against cdk-1.4.1
+** maintained at http://github.com/egonw/cdk
+** egonw knows who is using it, or he simply maintains it to scare people :)
+
+* '''ebicdk'''
+** maintained at http://www.ebi.ac.uk/steinbeck-srv/git/cdk
+** presumably they are part of http://www.ebi.ac.uk/steinbeck-srv/jchempaint-nightly/jchempaint-3.3.0.jar
+** it is not known if there is a cdk version in the cdk repo that they can be applied to cleanly, certainly not 1.4.1, 1.4.5, 1.4.10
+
+This means you can possibly get two different jchempaint applets/applications at Plovdiv and Cambridge.
+
+What does that mean for the jchempaint developer?
+* Nothing, as long as the JCP repo compiles cleanly with the CDK repo.
+
