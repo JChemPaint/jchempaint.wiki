@@ -21,6 +21,8 @@ The CDK itself in principle has the Java code for rendering images, found in pac
 Due to circumstances it was decided for the JChempaint application and applet to fork away from CDK and instead hard copy the renderer and controller into JCP's own source folders. 
 So, you can find directories org/openscience/jchempaint/controller/ and org/openscience/jchempaint/renderer, a fork of the CDK's version with some specific patches applied.
 
+*This means effectively that there is a '''third branch of cdk''', namely those cdk modules within JCP that were cloned at the fork and developed independently. These are the renderer and inchi modules, and possibly controller.
+
 '''CDK git clone (EBI details)'''
 
 As virtual EBI user 'cheminf' we publish our own CDK patched code through http://www.ebi.ac.uk/steinbeck-srv/git/cdk/.  
