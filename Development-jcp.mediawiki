@@ -135,6 +135,7 @@ Virtual user "cheminf" runs a daily cron job that puts the latest development bu
 '''Some more topics'''
 
 * [[Cdk and its branches]]
+* [[List of CDK modules needed by JCP HEAD]]
 * [[New Renderer Architecture]]
 * [[Jcp3/Internationalization]]
 * [[Undo/Redo]]
