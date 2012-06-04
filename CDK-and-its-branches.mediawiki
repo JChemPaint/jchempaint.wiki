@@ -2,7 +2,7 @@ Let's gather what is known about the branches of CDK that presumably hold code t
 
 * '''CDK-JChemPaint''': this "patch" is against cdk-1.4.1
 ** maintained at http://github.com/egonw/cdk
-** egonw knows who is using it, or he simply maintains it to scare people :)
+** this appears to be the code necessary to make groovy-jcp work...
 
 * '''ebicdk'''
 ** maintained at http://www.ebi.ac.uk/steinbeck-srv/git/cdk
