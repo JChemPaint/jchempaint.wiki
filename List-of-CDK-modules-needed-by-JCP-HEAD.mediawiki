@@ -7,7 +7,6 @@
 *cdk-io.jar
 *cdk-isomorphism.jar
 *cdk-libiocml.jar
-*cdk-nonotify.jar
 *cdk-qm.jar
 *cdk-reaction.jar
 *cdk-sdg.jar
