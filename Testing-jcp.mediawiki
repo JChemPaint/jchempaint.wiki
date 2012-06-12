@@ -1,3 +1,5 @@
 We use visual GUI testing for quality assurance of the JCP applet (this could also be introduced for the application, but since they share the code we do it for the applet only right now. This uses [http://fest.easytesting.org/swing/wiki/pmwiki.php Fest] and JUnit. Test are found in src/test. Running AllJCPTests as JUnit test runs all tests. You should always run these before and after you test.
 
 For new functionality, tests should be added. Have a look at the code to see how this is done. In general, you need to simulate the user actions via fest and then test if appropriate changes on the model took place. Note that currently test do not do a visual check, but check the model. In most cases this should be sufficient and visual checks are difficult.
+
+If you have the JCP source installed as an Eclipse project, you can even run individual tests and parts of them by right-clicking on the resp. class or method in the project view, then Run as/JUnit test.
