@@ -1,5 +1,8 @@
+*cdk-annotation.jar
+*cdk-atomtype.jar
 *cdk-core.jar
 *cdk-data.jar
+*cdk-dict.jar
 *cdk-extra.jar
 *cdk-formula.jar
 *cdk-interfaces.jar
