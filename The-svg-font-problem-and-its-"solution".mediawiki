@@ -7,7 +7,7 @@ is crucial in structural formulas, though, and makes the difference between a go
 and a nice try, so this has to be solved to satisfaction.
 
 An attempt at a solution can be made by using so called
-'''SVG fonts'''<sup>[http://www.w3.org/TR/SVG/fonts.html 1]</su>,
+'''SVG fonts'''<sup>[http://www.w3.org/TR/SVG/fonts.html 1]</sup>,
 an SVG feature
 through which you should be able to send a copy of font with the SVG, effectively attacking
 point 1 of the problem. Copying a font should have no repercussions.
