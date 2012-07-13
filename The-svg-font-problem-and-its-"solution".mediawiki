@@ -6,21 +6,21 @@ to slight positioning problems with text fragments that are mostly ignored. Text
 is crucial in structural formulas, though, and makes the difference between a good looker
 and a nice try, so this has to be solved to satisfaction.
 
-An attempt at a solution can be made by using so called '''SVG fonts''' [http://www.w3.org/TR/SVG/fonts.html],
+An attempt at a solution can be made by using so called '''SVG fonts''' [http://www.w3.org/TR/SVG/fonts.html 1],
 an SVG feature
 through which you should be able to send a copy of font with the SVG, effectively attacking
-point 1 of the problem. By using an open font, copying the font should have no repercussions.
+point 1 of the problem. Copying a font should have no repercussions.
 Hmm. Should? Am I 100 per cent positive that, e.g., the Arial Bold from my Linux machine can
-be embedded in an SVG without any further legal ado? In Wikipedia we can read[http://en.wikipedia.org/wiki/Core_fonts_for_the_Web] the core fonts are from Microsoft and they still have a handle
+be embedded in an SVG without any further legal ado? In Wikipedia we can read[http://en.wikipedia.org/wiki/Core_fonts_for_the_Web 2] the core fonts are from Microsoft and they still have a handle
 when you try to distribute the fonts other than with their original exe! What's more,
 it wouldn't solve the problem because the oh-so net-friendly
-Mozilla browser doesn't support SVG fonts and simply substitutes one font of his own liking.
+Mozilla browser doesn't support SVG fonts and simply substitutes one font of his own liking[https://bugzilla.mozilla.org/show_bug.cgi?id=119490 3].
 
 It is possible to work around both restrictions by 1. using free/open source fonts; and
 2. instead of giving text, providing the glyph outlines as paths in the SVG (equivalent in
 inkscape to select text and perform "Object to Path"). Although this prevents the text from
 being searchable this is no loss with structural formulas. If you embed larger texts in the
 SVG those ones suffer less from the positioning problem discussed here and, thus, should be
-implemented as normal text. As a bonus, we no longer need a font size but can deal with
+implemented as normal text. As a bonus, we no longer need a font size in point but can deal with
 geometric objects in a unified way with a general metric.
 
