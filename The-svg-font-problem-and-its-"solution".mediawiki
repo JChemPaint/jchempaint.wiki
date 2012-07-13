@@ -28,4 +28,11 @@ SVG those ones suffer less from the positioning problem discussed here and, thus
 implemented as normal text. As a bonus, we no longer need a font size in point but can deal with
 geometric objects in a unified way with a general metric.
 
-So, how is this implemented in JCP?
+So, how is this implemented in JCP? First, we make sure we use a font that doesn't force us
+to blow up our (usually small) SVGs with legalese. This condition is fit by the GNU freefont-ttf
+package. Wait, you say, wouldn't we need to enclose a copy of the GPL? Relax, the package's
+README explicitly states: ''As a special exception, if you create a document which uses this font, and
+embed this font or unaltered portions of this font into the document, this
+font does not by itself cause the resulting document to be covered by the
+GNU General Public License.'' Wow. A big thanks to some thinking lawyer, and, of course, to URW
+who made the fonts available in the first place!
