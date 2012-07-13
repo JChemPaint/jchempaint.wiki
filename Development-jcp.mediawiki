@@ -142,6 +142,7 @@ Virtual user "cheminf" runs a daily cron job that puts the latest development bu
 * [[Zoom and scale]]
 * [[Templates]]
 * [[JCP GUI configuration]]
+* [[The SVG font problem and its solution]]
 
 
 * To report bugs in JCP or to propose enhancements: go to [https://github.com/JChemPaint/jchempaint/issues the issue tracker]
