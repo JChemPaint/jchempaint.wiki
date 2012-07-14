@@ -36,3 +36,9 @@ embed this font or unaltered portions of this font into the document, this
 font does not by itself cause the resulting document to be covered by the
 GNU General Public License.'' Wow. A big thanks to some thinking lawyer, and, of course, to URW
 who made the fonts available in the first place!
+
+The implementation includes a script to generate the needed values (bbox, advance, outline) for each
+character glyph as ready Java source. This is necessary only once, or to extend the character range covered.
+At the SVG side, the USE directive is employed to make the paths reusable. This makes two passes necessary,
+the first to write the USE directives, the second for the texts themselves, and the third for the bonds
+which should stop at the (slightly enlarged) bbox.
