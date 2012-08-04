@@ -10,7 +10,6 @@
 *cdk-io.jar
 *cdk-isomorphism.jar
 *cdk-libiocml.jar
-*cdk-qm.jar
 *cdk-reaction.jar
 *cdk-sdg.jar
 *cdk-smiles.jar
