@@ -1,11 +1,14 @@
 Welcome to the jchempaint wiki!
 
 '''News'''
+*July-August 2012: Basic SVG output is implemented
 *July 2012: Move to github is finished now; first release after hiatus already, a bugfix release
 *May 2012: Development, wiki, and tracker is being moved to github. Please forgive any anachronisms.
 
 '''''JChemPaint''''' (or JCP for short here) is the editor and viewer for 2D chemical structures developed using [http://sourceforge.net/apps/mediawiki/cdk/index.php?title=Main_Page CDK].
 It is implemented in several forms: a Java application and two varieties of Java applet.
+
+[[JCP-screenshot.png]]
 
 = JChemPaint Editor applet =
 
