@@ -9,7 +9,6 @@
 *cdk-ioformats.jar
 *cdk-io.jar
 *cdk-isomorphism.jar
-*cdk-libiocml.jar
 *cdk-reaction.jar
 *cdk-sdg.jar
 *cdk-smiles.jar
