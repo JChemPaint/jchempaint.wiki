@@ -118,6 +118,13 @@ These 'keep' instructions are done in the build.xml file, for example as in the 
    .....
 
  
+'''Logging'''
+
+To turn on logging in the application start it with
+    
+    java -Dcdk.debugging=true -Dlog4j.configuration=file:///home/ralf/log4j.properties -Dlog4j.debug -jar dist/jchempaint-...jar
+     
+
 '''Testing'''
 
 Junit tests are in place that test the drawing of structures with JChempaint. These test classes are located in src/test, an example is org.openscience.jchempaint.JCPEditorAppletDrawingTest.
