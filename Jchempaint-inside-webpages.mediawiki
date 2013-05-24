@@ -85,9 +85,13 @@ These are of specialized use; see e.g. [http://nmrshiftdb.ice.mpg.de NMRShiftDB]
 = Interacting with the applet =
 
 Depending on how you insert the applet in the page (<code>applet</code> or <code>object</code> tags), in JavaScript one refers to the applet using
-:<code>document.JCP</code>
+```javascript
+document.JCP;
+```
 or
-:<code>document.getElementById("JCP")</code>
+```javascript
+document.getElementById("JCP");
+```
 where "JCP" is whatever name was assigned when embedding the applet.
 
 == Applet methods ==
