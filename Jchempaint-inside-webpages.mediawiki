@@ -2,7 +2,7 @@
 
 Example usage of the <applet> tag for the JChemPaint applet:
 
-<pre>
+```html
 <applet code="org.openscience.jchempaint.applet.JChemPaintEditorApplet" 
         archive="jchempaint-applet-core.jar"
         name="Editor"
@@ -15,7 +15,7 @@ Example usage of the <applet> tag for the JChemPaint applet:
 <param name="boxBorder"       value="false">
 <param name="language"        value="en">
 </applet>
-</pre>
+```
 
 Notes:
 * Values for <code>width</code> and <code>height</code> (''500'' and ''400'' in the example) can be changed freely, but there is a mimimum needed to acommodate the interface in the JCP editor.
