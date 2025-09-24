@@ -8,36 +8,6 @@ Welcome to the jchempaint wiki!
 '''''JChemPaint''''' (or JCP for short here) is the editor and viewer for 2D chemical structures developed using [http://sourceforge.net/apps/mediawiki/cdk/index.php?title=Main_Page CDK].
 It is implemented in several forms: a Java application and two varieties of Java applet.
 
-[[JCP-screenshot.png]]
-
-= JChemPaint Editor applet =
-
-* An applet is a Java program that runs only within a web page.
-* The JCP Editor allows the user to draw chemical structures, and to import and export structure data in plain-text formats (SMILES, Molfile, CML)
-* It also allows to programmatically load and display a chemical structure, which can then be edited by the user.
-
-For demonstration, the Steinbeck group (EBI) hosts various releases of the applet. You can try the [http://www.ebi.ac.uk/steinbeck-srv/jchempaint-3.0.1/EditorApplet.html stable relase] there, or preview the [http://www.ebi.ac.uk/steinbeck-srv/jchempaint-nightly/EditorApplet.html development version].
-
-A snapshot of the 3.0 release applet is given below:
-
-[[JChemPaint_editor_shot.png]]
-
-To learn how to insert and use the applet within a web page, see [[JChemPaint Inside Webpages]].
-
-<hr /><br/>
-
-= JChemPaint Viewer applet=
-
-* (An applet is a Java program that runs only within a web page.)
-* The JCP Viewer only allows to programmatically display a chemical structure, which the user cannot modify.
-* [http://www.ebi.ac.uk/steinbeck-srv/jchempaint-nightly/ViewerApplet.html Demo page]
-
-[[JChemPaint_viewer_shot.png]]
-
-To learn how to insert and use the applet within a web page, see [[JChemPaint Inside Webpages]].
-
-<hr /><br />
-
 
 = JChemPaint application =
 
@@ -73,6 +43,39 @@ In some aspects JChemPaint is different from other 2D editors:
 * JChemPaint is available free of charge.
 * JChemPaint is translated into several languages: Dutch, French, German, Polish, Portuguese and Spanish.
 <hr /><br />
+
+= JChemPaint Editor applet =
+
+'''Note! [https://www.oracle.com/technetwork/java/javase/javaclientroadmapupdate2018mar-4414431.pdf Java Applets were deprecated] in Java SE 9, and removed from Java SE 11. It should not be used in production.'''
+
+* An applet is a Java program that runs only within a web page.
+* The JCP Editor allows the user to draw chemical structures, and to import and export structure data in plain-text formats (SMILES, Molfile, CML)
+* It also allows to programmatically load and display a chemical structure, which can then be edited by the user.
+
+For demonstration, the Steinbeck group (EBI) hosts various releases of the applet. You can try the [http://www.ebi.ac.uk/steinbeck-srv/jchempaint-3.0.1/EditorApplet.html stable relase] there, or preview the [http://www.ebi.ac.uk/steinbeck-srv/jchempaint-nightly/EditorApplet.html development version].
+
+A snapshot of the 3.0 release applet is given below:
+
+[[JChemPaint_editor_shot.png]]
+
+To learn how to insert and use the applet within a web page, see [[JChemPaint Inside Webpages]].
+
+<hr /><br/>
+
+= JChemPaint Viewer applet=
+
+'''Note! [https://www.oracle.com/technetwork/java/javase/javaclientroadmapupdate2018mar-4414431.pdf Java Applets were deprecated] in Java SE 9, and removed from Java SE 11. It should not be used in production.'''
+
+* (An applet is a Java program that runs only within a web page.)
+* The JCP Viewer only allows to programmatically display a chemical structure, which the user cannot modify.
+* [http://www.ebi.ac.uk/steinbeck-srv/jchempaint-nightly/ViewerApplet.html Demo page]
+
+[[JChemPaint_viewer_shot.png]]
+
+To learn how to insert and use the applet within a web page, see [[JChemPaint Inside Webpages]].
+
+<hr /><br />
+
 
 = Who did it? =
 
