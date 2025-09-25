@@ -11,7 +11,7 @@ It is implemented in several forms: a Java application and two varieties of Java
 
 = JChemPaint application =
 
-* The application is a stand-alone program. It needs an installed ''Java Virtual Machine'' for operation. If your system does not have a ''JVM'', get it from [http://www.java.com/ Sun's Java website]. 
+* The application is a stand-alone program. It needs an installed ''Java Virtual Machine'' for operation. If your system does not have a ''JVM'', install  Java Runtime Environment (JRE) or Java Development Kit (JDK) downloaded from multiple vendors: [https://adoptium.net/temurin/releases/ Eclipse Temurin], [https://www.azul.com/downloads Azul Zulu], [https://aws.amazon.com/corretto/ Amazon Corretto], [https://sap.github.io/SapMachine/ SAP SapMachine] or other sources. 
 * The JCP application has all the functionality of the JCP Editor applet (''see below''), plus file input and output.
 
 Below a screenshot of the 3.0 release:
